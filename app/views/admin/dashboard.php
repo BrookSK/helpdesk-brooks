@@ -10,6 +10,8 @@
         </div>
     </div>
 
+    <div class="alert alert-warning">Sucesso</div>
+
     <?php if ($msg = flash('success')): ?>
         <div class="alert alert-success alert-dismissible fade show"><?= escape($msg) ?><button type="button" class="btn-close" data-bs-dismiss="alert"></button></div>
     <?php endif; ?>
